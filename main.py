@@ -3,9 +3,8 @@
 import os
 
 TEXT = (
-    "in my defense it sat there from 6:12am with no name tag on it. "
-    "unattended pastry gets eaten in this house, you taught me that. "
-    "also i was on 4%."
+    "at 6:40 i logged it unclaimed, waited 10 minutes like always, then cleared it. "
+    "dad turned up at 6:51 in one slipper, holding a fork."
 )
 
 
